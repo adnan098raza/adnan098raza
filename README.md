@@ -15,7 +15,7 @@ adnan = {
     "studying":  "M.Sc. SAP Engineering & Analytics @ Hochschule Fresenius",
     "previously":"Senior TechOps Engineer @ Tecnotree (telecom ops, Linux, K8s, AWS)",
     "building":  ["AI agents", "SAP BTP extensions", "RAG apps"],
-    "looking_for": "Werkstudent roles in SAP / AI / Software",
+    "looking_for": "Internship in the UAE: IT operations, data, software, SAP",
     "learning":  ["German 🇩🇪", "DSA"],
 }
 ```
@@ -51,7 +51,7 @@ Turns a creator's YouTube videos and podcasts into a searchable knowledge base. 
 
 #### 🌐 [WebLingo](https://github.com/adnan098raza/web-lingo)
 A Chrome extension that auto-translates the sites you pick. Translation runs fully on your device through Chrome's built-in Translator API, with no API key and no server.
-`TypeScript` `Chrome Extension MV3`
+`JavaScript` `React` `Chrome Extension MV3`
 
 #### 📦 Idle Inventory Agent *(private, course project)*
 Finds idle stock in SAP HANA Cloud and has an LLM draft clearance recommendations.
